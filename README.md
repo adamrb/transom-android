@@ -20,6 +20,8 @@ also lists the NotePin S, which the maintainer has not tested; reports are welco
 prebuilt releases yet: build the APK yourself (below) and let your server host it for updates.
 Contributors and coding agents should start with [AGENTS.md](AGENTS.md).
 
+Blog post: [Transom](https://www.adamrb.com/2026/09/16/transom/)
+
 ## How it works
 
 ```
